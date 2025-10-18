@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-md bg-secondary">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#">
+        <h2>ThreadHaus</h2>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#collection">Orders</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="true">
+              Deals
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#collection">Watch</a></li>
+              <li><a class="dropdown-item" href="#dress">Dress</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#shoe">Shoe</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-disabled="true" href="#place">Location</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-success " type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="image/mian.1.webp" class="slide d-block w-100" alt="watch image">
+      </div>
+      <div class="carousel-item">
+        <img src="image/main.2.avif" class="slide d-block w-100" alt="dress image">
+      </div>
+      <div class="carousel-item">
+        <img src="image/main.3.jpg" class="slide w-100" alt="dress image">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- orders -->
+
+  <h2 class="text-center mt-3 mb-3" id="collection">collections</h2>
+
+  <div class="container">
+    <div class="row">
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem; height:761px">
+          <img src="image/watch.1.png" class="card-img-top" alt="orgin watch photo">
+          <div class="card-body">
+            <h5 class="card-title">ORGIN</h5>
+            <p class="text-title">The chunky digital display and labeled buttons evoke classic 80s and 90s tech, but
+              with a modern twist.
+            </p>
+            <p class="text-danger" style="margin-top: 55px;">USD:$800</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/watch.2.png" class="card-img-top" alt="moon watch photo">
+          <div class="card-body">
+            <h5 class="card-title">MOON</h5>
+            <p class="text-title">The casing features a sleek, transparent shell that reveals the inner tech, accented
+              with electric pink and cool blue tones. It’s not just a watch—it’s a window into the future.
+            </p>
+            <p class="text-danger">USD:$349</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/watch.5.png" class="card-img-top" alt="IN-BTWIN BLACK watch photo">
+          <div class="card-body">
+            <h5 class="card-title">IN-BTWIN BLACK</h5>
+            <p class="text-title">The black strap with white horizontal stripes adds a sleek, urban edge. It’s minimal,
+              but never boring—perfect for those who move between worlds, just like the name suggests: _IN-BTWN.
+            </p>
+            <p class="text-danger">USD:$499</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-3">
+      <div class="col d-flex justify-content-center" id="shoe">
+
+        <div class="card" style="width: 18rem;">
+          <img src="image/shoe.1.avif" class="card-img-top" alt="shoe image">
+          <div class="card-body">
+            <h5 class="card-title">Nike P-6000</h5>
+            <p class="card-text"> Inspired by vintage Pegasus models Classic Nike swoosh on the side, etro-futuristic
+              with a vibrant orange body, blue and yellow accents, and a digital display.</p>
+            <p class="text-danger">USD:$269</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/shoe.2.avif" class="card-img-top" alt="shoe image">
+          <div class="card-body">
+            <h5 class="card-title">Nike Air Max Plus</h5>
+            <p class="card-text">Inspired by the late '90s Air Max Plus silhouette. Sculpted for stability and grip,
+              with yellow highlights that echo the upper’s color scheme</p>
+            <p class="text-danger">USD:$299</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/WMNS+NIKE+AIR+MAX+MUSE.avif" class="card-img-top" alt="shoe image">
+          <div class="card-body">
+            <h5 class="card-title">Nike Zoom MMW 4</h5>
+            <p class="card-text">- Unlike traditional running shoes, this model emphasizes architectural form and
+              experimental materials. bold, industrial look.- Metallic silver upper with breathable black mesh overlays
+
+            </p>
+            <p class="text-danger">USD:$599</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-3">
+      <div class="col d-flex justify-content-center" id="dress">
+        <div class="card" style="width: 18rem;">
+          <img src="image/women.1.jpg" class="card-img-top" alt="dress image">
+          <div class="card-body">
+            <h5 class="card-title">Fur Coat</h5>
+            <p class="card-text">Dark brown fur which adds warmth and opulence. Four metallic clasp closures give it a
+              military-inspired edge—structured, commanding, and sleek</p>
+            <p class="text-danger">USD:$999</p>
+            <a href="#" class="btn btn-primary">Buy now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/women.2.jpg" class="card-img-top" alt="dress image">
+          <div class="card-body">
+            <h5 class="card-title">urban chic</h5>
+            <p class="card-text">The all-black ensemble creates a sleek, The long coat flows with motion, giving the
+              wearer a dynamic presence The all-black palette is timeless and powerful
+              <br>
+            </p>
+            <p class="text-danger">USD:$1099</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="image/women.33.webp" class="fimg card-img-top" alt="dress image">
+          <div class="card-body">
+            <h5 class="card-title">Button-down midi</h5>
+            <p class="card-text"> Likely a structured cotton blend or lightweight wool—perfect for transitional seasons
+              Button-down midi dress. Pointed toe, sleek leather finish</p>
+            <p class="text-danger">USD:$799</p>
+            <a href="#" class="btn btn-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid mt-5 bg-secondary">
+    <br>
+    <h2 class="text-center">ThreadHaus Fashion Store</h2>
+    <div class="row">
+      <div class="col">
+        <P>Street: 1437 Forest Avenue</P>
+        <P>City: Mineola</P>
+        <P>State/province/area: New York</P>
+        <P>Phone number: 646-761-2936</P>
+        <p>Email:someone@gmail.com</p>
+        <P>Zip code: 11501</P>
+        <P>Country calling code: +1</P>
+        <P>Country: United States</P>
+      </div>
+      <div class="col mt-3">
+        <h3 id="place">Location</h3>
+        <a href="https://maps.app.goo.gl/bf5o5rMah6GPtGy3A" target="_blank"><img class="img-fluid" src="image/map.png" alt="map img"></a>
+      </div>
+    </div>
+  </div>
+  <!-- Bootstrap JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+
+
+</body>
+
+
+</html>
